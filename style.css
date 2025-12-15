@@ -1,0 +1,92 @@
+body,html{
+    margin: 0;
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    font-family:'inter';
+}
+
+.menu{
+    margin-right:0;
+}
+.menu ul{
+    display:flex;
+    list-style-type: none;
+    gap: 20px;
+    margin-left: 1000px;
+}
+
+
+.menu a{
+    text-decoration: none;
+    color: #425564;
+
+}
+
+.main-image {
+    width: 100%;
+    height: 500px; 
+    overflow: hidden;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.main-title{
+    color: #fff;
+}
+
+
+.header{
+   background-color: #162028;
+    padding: 20px;
+}
+
+.products{
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+
+.products img{
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+
+.text-content{
+    margin-top: 600px;
+    margin-bottom: 500px;
+    display: inline-block;
+    background-image: url(images/inicio/imagens/bg_detalhe.png);
+    background-size: auto;
+    background-repeat: repeat;
+    text-align: center;
+    width: 800px;
+}
+
+.t2{
+    font-size: 50px;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
